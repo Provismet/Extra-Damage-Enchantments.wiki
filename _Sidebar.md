@@ -1,6 +1,6 @@
 [Home](https://github.com/Provismet/Extra-Damage-Enchantments/wiki)
 ***
-For Players  
+### For Players  
 <details><summary>Entity Groups</summary>
 
 * [Undead](https://github.com/Provismet/Extra-Damage-Enchantments/wiki/Group-Descriptions#undead)
@@ -18,7 +18,7 @@ For Players
 [Enchantments](https://github.com/Provismet/Extra-Damage-Enchantments/wiki/Enchantments)
 
 ***
-For Developers  
+### For Developers  
 
 [Datapacks](https://github.com/Provismet/Extra-Damage-Enchantments/wiki/Datapacks)  
 
