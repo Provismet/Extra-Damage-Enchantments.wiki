@@ -1,4 +1,4 @@
-[Home](https://github.com/Provismet/Extra-Damage-Enchantments/wiki)
+### [Home](https://github.com/Provismet/Extra-Damage-Enchantments/wiki)
 ***
 ### For Players  
 <details><summary>Entity Groups</summary>
