@@ -8,7 +8,7 @@ The final damage that is added by the enchantment is multiplied by the gamerule 
 Put simply:
 ```javascript
 damage_against_mobs = weapon_damage + enchantment_damage;
-damage_against_players = weapon_damage + (enchantment_damage * specialEnchantAgainstPlayersPercentEffectiveness.value);
+damage_against_players = weapon_damage + (enchantment_damage * gamerule.value);
 ```
 
 ## Note
