@@ -13,6 +13,9 @@ Extra Damage Enchantments is a mod that aims to create a simple over-arching str
 * [Fungifloral](https://github.com/Provismet/Extra-Damage-Enchantments/wiki/Group-Descriptions#fungifloral)
 * [Beastly](https://github.com/Provismet/Extra-Damage-Enchantments/wiki/Group-Descriptions#beastly)
 
+### Game Rule
+* [specialEnchantAgainstPlayersPercentEffectiveness](https://github.com/Provismet/Extra-Damage-Enchantments/wiki/Special-Enchantment-Effectiveness-Against-Players)
+
 ## For Players
 If you are a player looking to learn more about this mod for your play session, check out the groupings listed above or go straight to the [enchantments](https://github.com/Provismet/Extra-Damage-Enchantments/wiki/Enchantments).
 
