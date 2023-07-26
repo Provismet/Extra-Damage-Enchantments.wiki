@@ -17,7 +17,7 @@ If you do not want to add this project to your `gradle.properties` then replace 
 ## gradle.properties
 ```gradle.properties
 # Dependencies
-    extrade_version = 1.0.2
+    extrade_version = 1.1.0
 ```
 
 Adding this to your `gradle.properties` is optional, but it reduces how much you will have to edit your `build.gradle` whenever there is a new release.
