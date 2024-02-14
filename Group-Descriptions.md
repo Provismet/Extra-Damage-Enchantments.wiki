@@ -28,7 +28,7 @@ Check the [Minecraft wiki](https://minecraft.fandom.com/wiki/Aquatic) for a comp
 
 ## Humanoid
 An ExtraDE entity group that represents the _people_ of the Minecraft world.  
-The tag for this group can be found [here](https://github.com/Provismet/Extra-Damage-Enchantments/blob/1.19/src/main/resources/data/extra_de/tags/entity_types/humanoid.json).
+The tag for this group can be found [here](https://github.com/Provismet/Extra-Damage-Enchantments/blob/1.2.0-mc1.20/src/main/generated/data/extra-damage-enchantments/tags/entity_types/humanoid.json).
 
 ### Contents
 The default contents of this group are:
@@ -41,7 +41,7 @@ The default contents of this group are:
 
 ## Outerworldly
 An ExtraDE entity group that represents creatures that are interdimensional on some way. This includes mobs from The End, mobs from outside our world, from the void, etc.  
-The tag for this group can be found [here](https://github.com/Provismet/Extra-Damage-Enchantments/blob/1.19/src/main/resources/data/extra_de/tags/entity_types/outerworldly.json).
+The tag for this group can be found [here](https://github.com/Provismet/Extra-Damage-Enchantments/blob/1.2.0-mc1.20/src/main/generated/data/extra-damage-enchantments/tags/entity_types/outerworldly.json).
 
 ### Contents
 * Endermen
@@ -50,7 +50,7 @@ The tag for this group can be found [here](https://github.com/Provismet/Extra-Da
 
 ## Arcane
 An ExtraDE entity group consisting of mobs that are highly magical in nature. These are mobs that would feasibly be "made of magic" or otherwise require it as a bodily function.  
-The tag for this group can be found [here](https://github.com/Provismet/Extra-Damage-Enchantments/blob/1.19/src/main/resources/data/extra_de/tags/entity_types/arcane.json).
+The tag for this group can be found [here](https://github.com/Provismet/Extra-Damage-Enchantments/blob/1.2.0-mc1.20/src/main/generated/data/extra-damage-enchantments/tags/entity_types/arcane.json).
 
 ### Contents
 * Allays
@@ -61,7 +61,7 @@ The tag for this group can be found [here](https://github.com/Provismet/Extra-Da
 
 ## Fungifloral
 An ExtraDE entity group consisting of fungi-based mobs and flora-based mobs. This group is extremely small for vanilla mobs.  
-The tag for this group can be found [here](https://github.com/Provismet/Extra-Damage-Enchantments/blob/1.19/src/main/resources/data/extra_de/tags/entity_types/fungifloral.json).
+The tag for this group can be found [here](https://github.com/Provismet/Extra-Damage-Enchantments/blob/1.2.0-mc1.20/src/main/generated/data/extra-damage-enchantments/tags/entity_types/fungifloral.json).
 
 ### Contents
 * Creepers
@@ -70,7 +70,7 @@ The tag for this group can be found [here](https://github.com/Provismet/Extra-Da
 
 ## Beastly
 An ExtraDE entity group consisting of animals and beasts. All standard land animals fall into this category as well as Hoglins.  
-The tag for this group can be found [here](https://github.com/Provismet/Extra-Damage-Enchantments/blob/1.19/src/main/resources/data/extra_de/tags/entity_types/beastly.json).
+The tag for this group can be found [here](https://github.com/Provismet/Extra-Damage-Enchantments/blob/1.2.0-mc1.20/src/main/generated/data/extra-damage-enchantments/tags/entity_types/beastly.json).
 
 ### Contents
 * Cows
